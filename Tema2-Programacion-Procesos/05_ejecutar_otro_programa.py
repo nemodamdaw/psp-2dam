@@ -7,7 +7,7 @@ from pathlib import Path
 if __name__ == "__main__":
     ruta = Path(__file__).with_name("05_tarea_externa.py")
     resultado = subprocess.run(
-        [sys.executable, str(ruta), "María"],
+        [sys.executable, str(ruta), "Maria", "De la O"],
         capture_output=True,
         text=True,
         check=True
